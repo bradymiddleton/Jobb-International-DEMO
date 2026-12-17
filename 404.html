@@ -1,0 +1,9 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><title>Page not found</title>
+<script>
+  // Pages serves this for any missing path; send visitors to the Jobb home page of this demo.
+  var seg = location.pathname.split("/").filter(Boolean);
+  var base = location.hostname.endsWith("github.io") && seg.length ? "/" + seg[0] + "/" : "/";
+  location.replace(base + "jobb/");
+</script></head>
+<body><p>Page not found. <a href="./">Go to the demo home page</a>.</p></body></html>
