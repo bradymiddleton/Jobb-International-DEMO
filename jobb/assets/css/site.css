@@ -100,6 +100,11 @@ a{color:inherit}
   .hero.has-photo .hero-h{font-size:clamp(44px,9vw,80px)}
   .mosaic span{font-size:12px;padding:6px 8px}
 }
+@media (max-width:600px){
+  .mosaic{grid-template-columns:minmax(0,1fr);grid-template-rows:repeat(3,128px);height:auto;margin-top:40px}
+  .mosaic img{object-position:50% 55%}
+  .mosaic span{font-size:13px;padding:7px 12px}
+}
 .kicker{font:600 16px/1 var(--body);color:var(--accent);margin:0 0 26px;animation:rise .8s var(--ease) both}
 .hero-h{display:flex;flex-direction:column;gap:clamp(14px,1.6vw,22px);margin:0 0 clamp(36px,5vw,56px);font-size:clamp(46px,8.4vw,118px);line-height:.95}
 .hl{display:flex;flex-direction:column;align-items:flex-start;gap:8px;color:#fff;text-decoration:none;animation:rise .9s var(--ease) both}
